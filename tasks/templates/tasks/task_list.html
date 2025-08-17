@@ -1,0 +1,7 @@
+{% for task in tasks %}
+    <h3>{{ task.title }}</h3>
+    <p>{{ task.description }}</p>
+    <p>Priority: {{ task.priority }}</p>
+    <p>Status: {% if task.status %}Complete{% else %}Incomplete{% endif %}</p>
+{% endfor %}
+<a href="/tasks/create/">Create New Task</a>
